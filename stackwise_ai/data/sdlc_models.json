@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Agile",
+    "deadline": "short",
+    "team_sizes": ["small", "medium", "large"],
+    "project_types": ["prototype", "web_api", "enterprise", "ml_backend"]
+  },
+  {
+    "name": "Waterfall",
+    "deadline": "flexible",
+    "team_sizes": ["medium", "large"],
+    "project_types": ["enterprise"]
+  },
+  {
+    "name": "Spiral",
+    "deadline": "flexible",
+    "team_sizes": ["medium", "large"],
+    "project_types": ["ml_backend", "enterprise"]
+  }
+]

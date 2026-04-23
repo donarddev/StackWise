@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Python",
+    "project_types": ["ml_backend", "prototype", "web_api"],
+    "experience": ["junior", "intermediate", "senior"],
+    "rapid_dev": true
+  },
+  {
+    "name": "Java",
+    "project_types": ["enterprise", "web_api"],
+    "experience": ["intermediate", "senior"],
+    "rapid_dev": false
+  },
+  {
+    "name": "JavaScript",
+    "project_types": ["prototype", "web_api"],
+    "experience": ["junior", "intermediate", "senior"],
+    "rapid_dev": true
+  }
+]

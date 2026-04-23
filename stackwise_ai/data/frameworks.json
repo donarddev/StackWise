@@ -1,0 +1,30 @@
+[
+  {
+    "name": "FastAPI",
+    "language": "Python",
+    "project_types": ["web_api", "ml_backend"],
+    "experience": ["intermediate", "senior"],
+    "rapid_dev": true
+  },
+  {
+    "name": "Django",
+    "language": "Python",
+    "project_types": ["web_api", "enterprise"],
+    "experience": ["junior", "intermediate", "senior"],
+    "rapid_dev": true
+  },
+  {
+    "name": "Spring Boot",
+    "language": "Java",
+    "project_types": ["enterprise", "web_api"],
+    "experience": ["intermediate", "senior"],
+    "rapid_dev": false
+  },
+  {
+    "name": "Express",
+    "language": "JavaScript",
+    "project_types": ["web_api", "prototype"],
+    "experience": ["junior", "intermediate", "senior"],
+    "rapid_dev": true
+  }
+]

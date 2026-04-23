@@ -1,0 +1,1 @@
+"""StackWise AI application package."""
